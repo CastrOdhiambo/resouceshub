@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-001",
+    "title": "Form 3 Computer Studies Revision Paper",
+    "description": "Full revision paper covering program control structures, number systems, and data representation.",
+    "category": "Revision Papers",
+    "tags": ["Computer Studies", "Form 3", "Revision"],
+    "fileUrl": "https://example.com/files/form3-computer-studies-revision.pdf",
+    "fileType": "PDF",
+    "size": "1.2 MB",
+    "dateAdded": "2026-06-01"
+  },
+  {
+    "id": "res-002",
+    "title": "Student Marks Analysis Template",
+    "description": "Editable spreadsheet template for KCSE and CBC grading analysis with automatic grade calculation.",
+    "category": "Spreadsheets",
+    "tags": ["Excel", "Marks Analysis", "CBC", "8-4-4"],
+    "fileUrl": "https://example.com/files/marks-analysis-template.xlsx",
+    "fileType": "XLSX",
+    "size": "480 KB",
+    "dateAdded": "2026-06-05"
+  },
+  {
+    "id": "res-003",
+    "title": "Mathematics Form 2 Notes",
+    "description": "Comprehensive class notes covering algebra, geometry, and trigonometry for Form 2 learners.",
+    "category": "Notes",
+    "tags": ["Mathematics", "Form 2", "Notes"],
+    "fileUrl": "https://example.com/files/mathematics-form2-notes.docx",
+    "fileType": "DOCX",
+    "size": "890 KB",
+    "dateAdded": "2026-06-10"
+  },
+  {
+    "id": "res-004",
+    "title": "Digital Literacy Basics Handbook",
+    "description": "Foundational guide to digital literacy for secondary school learners, covering hardware, software, and safe internet use.",
+    "category": "Handbooks",
+    "tags": ["Digital Literacy", "ICT", "Handbook"],
+    "fileUrl": "https://example.com/files/digital-literacy-basics.pdf",
+    "fileType": "PDF",
+    "size": "2.4 MB",
+    "dateAdded": "2026-06-15"
+  },
+  {
+    "id": "res-005",
+    "title": "Term 2 Fee Structure Sheet",
+    "description": "Editable spreadsheet outlining the Term 2 fee structure for all forms.",
+    "category": "Spreadsheets",
+    "tags": ["Fees", "Admin", "Excel"],
+    "fileUrl": "https://example.com/files/term2-fee-structure.xlsx",
+    "fileType": "XLSX",
+    "size": "150 KB",
+    "dateAdded": "2026-06-20"
+  },
+  {
+    "id": "res-006",
+    "title": "English Composition Past Papers",
+    "description": "Compilation of the last five years of KCSE English composition past papers with marking schemes.",
+    "category": "Revision Papers",
+    "tags": ["English", "Past Papers", "KCSE"],
+    "fileUrl": "https://example.com/files/english-composition-past-papers.pdf",
+    "fileType": "PDF",
+    "size": "3.1 MB",
+    "dateAdded": "2026-06-25"
+  }
+]

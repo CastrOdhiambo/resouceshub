@@ -1,0 +1,43 @@
+[
+  {
+    "day": "Monday",
+    "items": [
+      { "id": "mon-1", "time": "07:30 - 08:10", "subject": "Mathematics", "type": "Lesson", "location": "Room 12" },
+      { "id": "mon-2", "time": "08:10 - 08:50", "subject": "Computer Studies", "type": "Lesson", "location": "ICT Lab" },
+      { "id": "mon-3", "time": "09:30 - 10:10", "subject": "English", "type": "Lesson", "location": "Room 12" },
+      { "id": "mon-4", "time": "14:00 - 15:00", "subject": "Staff Meeting", "type": "Meeting", "location": "Staffroom" }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "items": [
+      { "id": "tue-1", "time": "07:30 - 08:10", "subject": "Computer Studies", "type": "Lesson", "location": "ICT Lab" },
+      { "id": "tue-2", "time": "08:10 - 08:50", "subject": "Physics", "type": "Lesson", "location": "Lab 1" },
+      { "id": "tue-3", "time": "10:10 - 10:50", "subject": "Games", "type": "Activity", "location": "Field" }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "items": [
+      { "id": "wed-1", "time": "07:30 - 08:10", "subject": "Mathematics", "type": "Lesson", "location": "Room 12" },
+      { "id": "wed-2", "time": "08:50 - 09:30", "subject": "Computer Studies CAT", "type": "Assessment", "location": "ICT Lab" },
+      { "id": "wed-3", "time": "13:00 - 14:00", "subject": "Digital Literacy Club", "type": "Club", "location": "ICT Lab" }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "items": [
+      { "id": "thu-1", "time": "07:30 - 08:10", "subject": "English", "type": "Lesson", "location": "Room 12" },
+      { "id": "thu-2", "time": "08:10 - 08:50", "subject": "Computer Studies", "type": "Lesson", "location": "ICT Lab" },
+      { "id": "thu-3", "time": "10:10 - 10:50", "subject": "Kiswahili", "type": "Lesson", "location": "Room 12" }
+    ]
+  },
+  {
+    "day": "Friday",
+    "items": [
+      { "id": "fri-1", "time": "07:30 - 08:10", "subject": "Mathematics", "type": "Lesson", "location": "Room 12" },
+      { "id": "fri-2", "time": "08:10 - 08:50", "subject": "Computer Studies", "type": "Lesson", "location": "ICT Lab" },
+      { "id": "fri-3", "time": "14:00 - 15:00", "subject": "Marks Entry & Reporting", "type": "Admin", "location": "Staffroom" }
+    ]
+  }
+]
